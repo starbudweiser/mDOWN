@@ -101,6 +101,10 @@ enum MainWindow {
                              styleMask: [.titled, .closable, .miniaturizable, .resizable, .fullSizeContentView], backing: .buffered, defer: false)
             w.titlebarAppearsTransparent = true
             w.titleVisibility = .hidden
+            // Barre vide « unified » : les boutons de fenêtre se centrent dans l'en-tête de 52 pt.
+            w.toolbar = NSToolbar()
+            w.toolbarStyle = .unified
+            w.titlebarSeparatorStyle = .none
             w.isMovableByWindowBackground = true
             w.isReleasedWhenClosed = false
             w.minSize = NSSize(width: 940, height: 620)

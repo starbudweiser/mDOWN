@@ -70,6 +70,7 @@ enum About {
         let w = NSWindow(contentRect: .zero, styleMask: [.titled, .closable], backing: .buffered, defer: false)
         w.title = L.t("menu.about")
         w.isReleasedWhenClosed = false
+        w.sable()
         let content = NSView()
         content.addSubview(stack)
         NSLayoutConstraint.activate([stack.topAnchor.constraint(equalTo: content.topAnchor), stack.leadingAnchor.constraint(equalTo: content.leadingAnchor),
