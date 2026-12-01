@@ -1,4 +1,4 @@
-:root{--bg:#ece3d0;--card:#f7f1e3;--ctl:#e1d6bd;--line:#d6c9ab;--t:#2b2619;--t2:#5c533d;--acc:#2b2619;--on:#f7f1e3;--ok:#2f7d4a;--err:#c0392b;--m:#0e9f87}
+:root{--bg:#ece3d0;--card:#f7f1e3;--ctl:#e1d6bd;--line:#d6c9ab;--t:#2b2619;--t2:#5c533d;--acc:#0369a1;--on:#fff;--ok:#276038;--err:#9e2c1b;--m:#0e9f87}
 @media (prefers-color-scheme:dark){:root{--bg:#131316;--card:#232327;--ctl:#2c2c31;--line:#303035;--t:#f5f5f7;--t2:#98989f;--acc:#0a84ff;--on:#fff;--ok:#30d158;--err:#ff6961;--m:#22c3a6}}
 *{box-sizing:border-box;margin:0}
 body{width:360px;padding:12px;background:var(--bg);color:var(--t);font:13px/1.4 -apple-system,system-ui,sans-serif;display:flex;flex-direction:column;gap:10px}

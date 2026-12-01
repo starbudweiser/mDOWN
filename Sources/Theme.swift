@@ -11,15 +11,16 @@ enum T {
     }
     static let bg = dyn(0xece3d0, 0x131316)
     static let card = dyn(0xf7f1e3, 0x232327)
+    static let chrome = dyn(0xf7f1e3, 0x131316)   // barre du haut : surface claire du sable
     static let ctl = dyn(0xe1d6bd, 0x2c2c31)
     static let line = dyn(0xd6c9ab, 0x303035)
     static let text = dyn(0x2b2619, 0xf5f5f7)
     static let text2 = dyn(0x5c533d, 0x98989f)
-    static let acc = dyn(0x2b2619, 0x0a84ff)
-    static let onAcc = dyn(0xf7f1e3, 0xffffff)
-    static let ok = dyn(0x2f7d4a, 0x30d158)
-    static let warn = dyn(0xa2650f, 0xff9f0a)
-    static let err = dyn(0xc0392b, 0xff6961)
+    static let acc = dyn(0x0369a1, 0x0a84ff)
+    static let onAcc = dyn(0xffffff, 0xffffff)
+    static let ok = dyn(0x276038, 0x30d158)
+    static let warn = dyn(0x764b06, 0xff9f0a)
+    static let err = dyn(0x9e2c1b, 0xff6961)
     static let thumb = dyn(0x2b2619, 0x2c2c31)
     static let onThumb = dyn(0xf7f1e3, 0xf5f5f7)
     /// Le « m » du nom prend la couleur du logo.

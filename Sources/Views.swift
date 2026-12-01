@@ -59,6 +59,7 @@ struct ContentView: View {
             IconButton(symbol: "gearshape", help: L.t("set.title")) { showSettings = true }
         }
         .padding(.horizontal, 18).frame(height: 52)
+        .background(T.chrome)
     }
 
     private var main: some View {
