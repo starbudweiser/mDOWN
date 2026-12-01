@@ -52,13 +52,13 @@ struct ContentView: View {
 
     private var header: some View {
         HStack(spacing: 10) {
-            BrandName().padding(.leading, 70)
+            BrandName().padding(.leading, 86)
             Spacer()
             Circle().fill(T.ok).frame(width: 8, height: 8).overlay(Circle().stroke(T.ok.opacity(0.25), lineWidth: 3))
             Text(L.t("svc.active", memFmt.string(fromByteCount: Int64(memory * 1_048_576)))).font(.system(size: 12)).foregroundColor(T.text2)
             IconButton(symbol: "gearshape", help: L.t("set.title")) { showSettings = true }
         }
-        .padding(.horizontal, 16).frame(height: 52)
+        .padding(.horizontal, 18).frame(height: 52)
     }
 
     private var main: some View {
