@@ -17,7 +17,7 @@ if [ -n "${DEV:-}" ]; then
   /usr/libexec/PlistBuddy -c "Set :CFBundleURLTypes:0:CFBundleURLSchemes:0 mdown-dev" "$APP/Contents/Info.plist"
 fi
 cp -R Extension "$APP/Contents/Resources/Extension"
-SIGN="/Volumes/SKYRIM/TOOLS/MAC/_tools/sign_app.sh"
+SIGN="/Volumes/OWC 6To/TAF/DEV/_TOOLS/sign_app.sh"
 if [ -x "$SIGN" ]; then "$SIGN" "$APP"; else codesign --force --deep -s - "$APP"; fi
 if [ -z "${NO_INSTALL:-}" ]; then
   mkdir -p "$DEST"
