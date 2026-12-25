@@ -11,6 +11,8 @@ rm -rf "$APP"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 swiftc -O -swift-version 5 -parse-as-library -target arm64-apple-macos15 -o "$APP/Contents/MacOS/mDOWN" Sources/*.swift
 cp assets/AppIcon.icns "$APP/Contents/Resources/AppIcon.icns"
+[ -f assets/compile/Assets.car ] || ./assets/make_car.sh
+cp assets/compile/Assets.car "$APP/Contents/Resources/"
 cp Resources/Info.plist "$APP/Contents/Info.plist"
 if [ -n "${DEV:-}" ]; then
   /usr/libexec/PlistBuddy -c "Set :CFBundleIdentifier fr.stephan.mdown.dev" -c "Set :CFBundleDisplayName mDOWN Dev" -c "Set :CFBundleName mDOWN Dev" "$APP/Contents/Info.plist"
